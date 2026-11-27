@@ -1,0 +1,14 @@
+﻿{
+  "expo": {
+    "name": "오늘의 웰니스",
+    "slug": "wellness-native",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "ios": {"bundleIdentifier": "app.wellnessnotes.mobile"},
+    "android": {"package": "app.wellnessnotes.mobile"},
+    "plugins": [
+      "expo-secure-store",
+      ["expo-image-picker", {"photosPermission": "인바디 결과표 사진을 첨부합니다.", "cameraPermission": "인바디 결과표를 촬영합니다.", "microphonePermission": false}]
+    ]
+  }
+}
