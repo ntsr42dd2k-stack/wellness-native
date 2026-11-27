@@ -7,3 +7,4 @@ dist/
 .env*
 dist-web/
 !.env.example
+.vercel
